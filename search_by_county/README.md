@@ -1,6 +1,8 @@
 # Searching for lichens by state and county
 
-These pages are intended to help people searching the Consortium of Lichen Herbaria (CLH) portal by state and county. There is one page for each state, listing the ways the state and its counties are written in the records. These are presented as lines ready to copy into the State and County search boxes.
+These pages are intended to help people searching the Consortium of Lichen Herbaria (CLH) portal by state and county. There is one page for each state, listing the ways the state and its counties are written in the records. Each line can be searched with one click, or copied into the portal's State and County search boxes.
+
+**These pages cover the 48 contiguous United States, and Hawaii.** They began there because those are the records the author knows best. The same method would work for Alaska, for the provinces of Canada, or for any other country.
 
 ## Why they are useful
 
@@ -19,7 +21,11 @@ The one record that `Montna` adds is a holotype, of *Sarcogyne alcesensis*.
 
 ## How to use them
 
-Open the page for your state. Copy its line into the State box, and the line for your county into the County box. A semicolon means "or". Nothing else in a line is a code: the spellings are as they stand in the records. A question mark is part of what someone wrote, not a wildcard, so `Maine?` finds only records that say "Maine?". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County".
+Open the page for your state and click **search** beside a county. The portal opens in a new tab with the results for every spelling in that line. To look for one species or genus, type its name in the box at the top of the page first.
+
+To combine a place with other parts of the portal's search, such as collector or date, use **copy** instead, and paste the lines into the State and County boxes. (This is the portal's public search page. The collection editor used by curators does not read these lines.) A semicolon means "or". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County". Nothing else in a line is a code: the spellings are as they stand in the records. A question mark is part of what someone wrote, not a wildcard, so `Maine?` finds only records that say "Maine?".
+
+The search buttons rely on the form of the portal's web addresses as of 2026-12-30. If that changes, the copy buttons will still work.
 
 ## What the variants are, and are not
 

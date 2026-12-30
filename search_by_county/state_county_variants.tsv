@@ -4229,7 +4229,7 @@ Michigan	Michigan	Iron Mountain	?	1
 Michigan	Michigan	Isabella Co.	Isabella	1
 Michigan	michigan	Isle Royale	?	1
 Michigan	Michigan	Jackson Co	Jackson	1
-Michigan	Michigan	Keewanaw	?	1
+Michigan	Michigan	Keewanaw	Keweenaw	1
 Michigan	Michigan	Kew	?	1
 Michigan	michigan	Keweenaw	Keweenaw	1
 Michigan	Michigan	Lawrence	?	1
@@ -4969,7 +4969,7 @@ Missouri	Missorui	Barry	Barry	1
 Missouri	Missouri	Barton Co.	Barton	1
 Missouri	Missouri	Benton Co. (MO)	Benton	1
 Missouri	Missouri	Boone County	Boone	1
-Missouri	Missouri	Bulter	?	1
+Missouri	Missouri	Bulter	Butler	1
 Missouri	Missouri	Burton	Barton	1
 Missouri	Missouri	Carter,	Carter	1
 Missouri	Missouri	Clay Co.	Clay	1
@@ -6322,7 +6322,7 @@ North Carolina	North Carolina	Sampson County	Sampson	3
 North Carolina	North Carolina	Watauga/Caldwell	Watauga | Caldwell	3
 North Carolina	NORTH CAROLINA		(blank)	2
 North Carolina	North Carolina	Avery/Watauga/Caldwell Cos.	Avery | Watauga	2
-North Carolina	North Carolina	Balden	?	2
+North Carolina	North Carolina	Balden	Bladen	2
 North Carolina	North Carolina	Beartrap	?	2
 North Carolina	North Carolina	Caldwell and Watauga counties	Caldwell | Watauga	2
 North Carolina	North Carolina	Camden Co. (NC)	Camden	2
@@ -6442,7 +6442,7 @@ North Carolina	North Carolina	Rockingham County	Rockingham	1
 North Carolina	North Carolina	Rookingham	Rockingham	1
 North Carolina	North Carolina	Roward	?	1
 North Carolina	North Carolina	San Mateo	?	1
-North Carolina	North Carolina	Sawin	?	1
+North Carolina	North Carolina	Sawin	Swain	1
 North Carolina	North Carolina	Sevier	?	1
 North Carolina	North Carolina	Sevier/Swain	Swain	1
 North Carolina	North Carolina	Slope	?	1
@@ -8294,7 +8294,7 @@ Texas	Texas	Kimble Co.	Kimble	2
 Texas	Texas	Leon County	Leon	2
 Texas	Texas	Matagorda Co.	Matagorda	2
 Texas	Texas	Montgomery County	Montgomery	2
-Texas	Texas	Neuces	?	2
+Texas	Texas	Neuces	Nueces	2
 Texas	Texas	Palo Pinto Co.	Palo Pinto	2
 Texas	Texas	Palo Pinto County	Palo Pinto	2
 Texas	Texas	Pecos Co.	Pecos	2
@@ -8494,7 +8494,7 @@ Utah	Utah	Salt Lake County	Salt Lake	3
 Utah	Utah	San Juan Co. (UT)	San Juan	3
 Utah	Utah	Toole	?	3
 Utah	Utah	Uitah	?	3
-Utah	Utah	Unitah	?	3
+Utah	Utah	Unitah	Uintah	3
 Utah	Utah	White Pine	?	3
 Utah	Utah	Beaver Co.	Beaver	2
 Utah	Utah	Carbon Co.	Carbon	2
@@ -9124,7 +9124,7 @@ Washington	Washington	Snohomish ?	Snohomish	6
 Washington	Washington	Chelan/ Kittitas	Chelan | Kittitas	5
 Washington	Washington State	Klickitat County	Klickitat	5
 Washington	Washington	Lewis/Skamania	Lewis | Skamania	5
-Washington	Washington	Peirce	?	5
+Washington	Washington	Peirce	Pierce	5
 Washington	Washington	Pend Orielle	Pend Oreille	5
 Washington	WASHINGTON	Pierce County	Pierce	5
 Washington	Washington	Stevens Co.	Stevens	5
