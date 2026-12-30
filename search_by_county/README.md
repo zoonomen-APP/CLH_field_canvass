@@ -19,7 +19,7 @@ The one record that `Montna` adds is a holotype, of *Sarcogyne alcesensis*.
 
 ## How to use them
 
-Open the page for your state. Copy its line into the State box, and the line for your county into the County box. A semicolon means "or". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County".
+Open the page for your state. Copy its line into the State box, and the line for your county into the County box. A semicolon means "or". Nothing else in a line is a code: the spellings are as they stand in the records. A question mark is part of what someone wrote, not a wildcard, so `Maine?` finds only records that say "Maine?". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County".
 
 ## What the variants are, and are not
 
