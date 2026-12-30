@@ -23,7 +23,9 @@ The one record that `Montna` adds is a holotype, of *Sarcogyne alcesensis*.
 
 Open the page for your state and click **search** beside a county. The portal opens in a new tab with the results for every spelling in that line. To look for one species or genus, type its name in the box at the top of the page first.
 
-To combine a place with other parts of the portal's search, such as collector or date, use **copy** instead, and paste the lines into the State and County boxes. (This is the portal's public search page. The collection editor used by curators does not read these lines.) A semicolon means "or". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County". Nothing else in a line is a code: the spellings are as they stand in the records. A question mark is part of what someone wrote, not a wildcard, so `Maine?` finds only records that say "Maine?".
+To combine a place with other parts of the portal's search, such as collector or date, use **copy** instead, and paste the lines into the State and County boxes. The collection editor used by curators does not read these lines. A semicolon means "or". The State box needs the whole value to match. The County box needs only the beginning, so `Thurston` also finds "Thurston Co." and "Thurston County". Nothing else in a line is a code: the spellings are as they stand in the records. A question mark is part of what someone wrote, not a wildcard, so `Maine?` finds only records that say "Maine?".
+
+The **search** buttons use neither the Classic Search nor the Advanced Search form. They go straight to the portal's results page. The lines from the **copy** buttons can be pasted into the State and County boxes of either form.
 
 The search buttons rely on the form of the portal's web addresses as of 2026-12-30. If that changes, the copy buttons will still work.
 
